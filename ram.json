@@ -1,0 +1,42 @@
+{
+    "title": "Mathematics Chapter 3 - MCQ Test",
+    "type": "mcq",
+    "durationMinutes": 15,
+    "instructions": [
+        "Total 3 questions hain aur sabhi compulsory hain.",
+        "Time khatam hone par test automatically submit ho jayega.",
+        "Submit karte hi aapko apna score screen par dikh jayega."
+    ],
+    "questions": [
+        {
+            "q": "Agar 3x + 7 = 22 hai, to x ki value kya hogi?",
+            "options": [
+                "3",
+                "5",
+                "7",
+                "15"
+            ],
+            "answer": "5"
+        },
+        {
+            "q": "sin(90°) + cos(0°) ki value kitni hoti hai?",
+            "options": [
+                "0",
+                "1",
+                "2",
+                "1/2"
+            ],
+            "answer": "2"
+        },
+        {
+            "q": "15 ka square kya hota hai?",
+            "options": [
+                "215",
+                "225",
+                "235",
+                "245"
+            ],
+            "answer": "225"
+        }
+    ]
+}

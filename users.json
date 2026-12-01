@@ -1,0 +1,12 @@
+[
+    {
+        "fullName": "Ram Kumar",
+        "password": "ram@2026",
+        "testFile": "ram.json"
+    },
+    {
+        "fullName": "Ananya Verma",
+        "password": "ananya@99",
+        "testFile": "ananya.json"
+    }
+]
